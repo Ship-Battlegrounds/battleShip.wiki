@@ -1,5 +1,3 @@
-Ejemplo de añadir barcos
-
 
 // Este ejemplo es con  el supuesto de que el barco está en horizontal.
 // El foreach y el for van dentro de "if (!isVertical)"
